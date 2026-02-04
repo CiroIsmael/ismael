@@ -1,0 +1,21 @@
+[project]
+name = "ai-qa-app"
+version = "0.1.0"
+description = "Aplicación IA con LangChain, LangGraph y LangSmith. Interfaz web, PDF y correo."
+authors = [{ name = "Proyecto IA" }]
+readme = ""
+requires-python = ">=3.10"
+dependencies = [
+  "langchain>=0.2.0",
+  "langgraph>=0.2.0",
+  "langsmith>=0.1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]

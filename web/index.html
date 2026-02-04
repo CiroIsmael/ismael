@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplicación IA</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Aplicación de IA</h1>
+    <form id="qa-form">
+      <label for="question">Pregunta</label>
+      <textarea id="question" required placeholder="Ingrese su pregunta"></textarea>
+      <label for="email">Correo electrónico</label>
+      <input id="email" type="email" required value="i2311822@continental.edu.pe" disabled />
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="result" class="result">
+      <h2>Respuesta</h2>
+      <pre id="answer"></pre>
+      <div class="meta">
+        <span id="email_status"></span>
+        <a id="pdf_link" href="#" target="_blank" style="display:none">Descargar PDF</a>
+      </div>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
